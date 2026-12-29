@@ -1,0 +1,115 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Heroes III for Mac · TESTING</title><style>body{font:17px/1.6 system-ui,sans-serif;max-width:920px;margin:40px auto;padding:0 24px;color:#192132;background:#faf9f5}a{color:#17589a}table{border-collapse:collapse;display:block;overflow:auto}td,th{border:1px solid #bbb;padding:8px}pre{overflow:auto;background:#eee;padding:12px}code{overflow-wrap:anywhere}h1,h2,h3{line-height:1.3}</style></head><body><p><a href="START_HERE.html">Start here</a></p><h1 id="compatibility-and-verification">Compatibility and verification</h1>
+<p>Version <strong>1.0.0</strong> is the owner-accepted release.</p>
+<h2 id="supported-runtime-profile">Supported runtime profile</h2>
+<p>Porting Kit <strong>7.0.2</strong>, wrapper <strong>3.0.6_2</strong>, engine <strong>wine sikarugir 10.0
+(revision 3)</strong>. Complete is the English GOG Windows edition. Classic WoG uses
+<strong>3.58f + the October 2006 scripts</strong>, with HD <strong>5.3 R6</strong> and <strong>HD+ off</strong>.
+Other engine generations require separate qualification. This does not establish
+compatibility with ERA, HotA, VCMI or every WoG option.</p>
+<table>
+<thead>
+<tr>
+<th>Workflow</th>
+<th>Verification scope</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Complete</td>
+<td>Menu and playable scenario observed.</td>
+</tr>
+<tr>
+<td>WoG single player</td>
+<td>WoGification, adventure movement, rendered battle, victory, save, full exit and fresh-process reload passed for the checked HD profile.</td>
+</tr>
+<tr>
+<td>Original Complete and WoG editors</td>
+<td>Edit, Save As, full exit, fresh reopen and load/render in the matching game passed.</td>
+</tr>
+<tr>
+<td>Local TCP/IP</td>
+<td>Independent clients joined, exchanged turns and rejoined a saved session. This does not qualify separate physical computers or internet play.</td>
+</tr>
+<tr>
+<td>WoG network combat</td>
+<td>A separate enhanced-Artillery-off duel completed. Enhanced Artillery can produce inconsistent precombat casualties; the original discrepancy remains unresolved. Post-battle save/rejoin is not covered by that duel result.</td>
+</tr>
+<tr>
+<td>Physical Intel / separate computers / internet play</td>
+<td>Not qualified. Universal helper compilation or Rosetta does not establish game compatibility there.</td>
+</tr>
+<tr>
+<td>Codex-authored mod gameplay</td>
+<td>No new mod's off/on/off effect is qualified by static import fixtures.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="owner-acceptance-of-presentation-and-audio">Owner acceptance of presentation and audio</h2>
+<p>After playing through testing, the owner reported silent audio, a bottom-bar
+black corner, smaller town/battle views and suppressed object dialogs. WoG's
+stored music/effects and remembered volumes were zero; all four were restored
+to 5. Both working-edition HD profiles now use source size 800x600 and
+UI.AdvMgr.SkipMapMsgs = 0. Exact settings backups were retained. All 332 checked
+save/map files matched before and after these repairs.</p>
+<p>The fresh HD run showed a full-width resource/date bar and a town occupying the
+whole game canvas. Automated audio capture was unavailable and the battle view
+was not independently rechecked during that run. The owner subsequently
+confirmed that all works and authorized release. This owner acceptance covers
+the reported presentation/audio fixes; it does not erase the distinct enhanced
+Artillery network-combat limit recorded above. Original loose resource pickups
+continue to use the corner status panel.</p>
+<h2 id="version-1-launcher">Version 1 launcher</h2>
+<p>The launcher opens the selected wrapper's native CustomEXE shortcuts through
+Launch Services. It does not run raw Wine, replace the wrapper's main target,
+install network components or change the wrapper's main launch target.
+The first WoG setup applies sound/message defaults while that wrapper is closed,
+backing up its exact HD settings and registry. Defaults apply once and later user
+preferences are preserved; saves and scripts are not edited.
+The checked native wrapper/template identities are explicit; unknown generations
+are refused. This is a trusted local wrapper integration, not containment of
+hostile applications or adversarial concurrent file replacement.</p>
+<p>The native shortcut process may outlive or exit before the actual game. App-open
+completion is never used as proof that the game has closed. File-changing actions
+check for running processes belonging to the selected wrapper and require the
+user to confirm its windows are closed. Other wrappers are not stopped.</p>
+<p>WoG's updater can use a registered destination independent of its own EXE path.
+Version 1 reads and checks that value before opening the updater, backs up the
+whole selected game including saves, and asks the user to review its native
+installer destination. A restored folder needs matching registration before
+further package installation. Existing games/backups remain intact.</p>
+<p>The release review records actual checked WoG extraction and live launcher
+acceptance: game-app selection, remembered editions, Complete and WoG menu launches
+through their HD shortcuts, and both original editor workspaces. Existing games
+and saves were preserved using a disposable test copy. The app-folder chooser fix
+and renamed-wrapper confirmation were exercised in the real UI.</p>
+<p>Automation covers both helper architectures, native and existing Rosetta
+self-tests, explicit wrapper/shortcut target binding, linked/foreign/replaced
+input refusal, source/preset/package import, collision refusal, save-preserving
+backup and independent restore, extraction checks, UI layouts and package/source
+consistency. Final results are recorded in the accompanying release review.
+It does not qualify untested gameplay features.</p>
+<h2 id="downloaded-package-review">Downloaded-package review</h2>
+<p>The published 1.0.0 download passed archive checksums and a strict app-signature
+check. DMG, ZIP and app-bundled guides matched. The downloaded app passed layout
+checks with isolated preferences: no remembered installation was used. The
+revised README and installation guide follow a new user from release download
+through the Complete base-game installation and then WoG. A complete fresh Porting Kit/GOG
+installation on a clean Mac was not repeated for this documentation review.</p>
+<h2 id="build-and-verify">Build and verify</h2>
+<p>On a Mac with existing Apple developer tools and a dual-architecture macOS 11 SDK:</p>
+<pre><code class="language-sh">bash verify.sh &quot;/private/tmp/heroes-v1-check/Heroes III for Mac.app&quot;
+</code></pre>
+<p>This builds the native helper, checks both CPU slices/macOS 11 deployment target,
+strict ad-hoc signature, filesystem fixtures and existing Rosetta execution.
+Use <code>--check-wrapper GAME_APP</code> for a read-only association/shortcut check.
+<code>--validate-script SCRIPT_ERM GAME_FOLDER</code> performs read-only script preflight.
+<code>--layout-test --layout-output /private/tmp/heroes-layout.png</code> renders only the
+helper's own views using a temporary preference suite set with
+<code>HEROES_MAC_PREFERENCES_SUITE</code>. It never launches game binaries.</p>
+<h2 id="first-use-wog-defaults">First-use WoG defaults</h2>
+<p>Fixtures verify nonzero music/effects defaults in the native WoG registry and HD
+profile, central object messages, HD+ off, creation from the bundled HD template,
+exact settings backups, preservation of positive volume levels and later user
+choices, live-wrapper/linked-path refusal and unchanged saves. The established
+runtime settings were previously tested in game; this release automates their
+one-time application. A fresh manual installation remains outside that fixture.</p></body></html>

@@ -202,7 +202,7 @@ final class Launcher: NSObject, NSApplicationDelegate, NSWindowDelegate {
     } }
     @objc func openFolder() { openGameFolder("") }; @objc func maps() { openGameFolder("Maps") }; @objc func saves() { openGameFolder("Games") }; @objc func presets() { openGameFolder("Presets") }; @objc func sources() { openGameFolder("Workshop/Mod Sources") }
     @objc func options() { show("In WoG: New Game → Single Scenario → WoG Options. Tick features on or off; right-click for help. Use Save/Load for option presets and start a new scenario. A checkbox selects installed rules; it cannot uninstall a package's resources. Codex scripts must be tested off → on → off in a disposable copy.") }
-    @objc func guide() { if let url = Bundle.main.url(forResource: "START_HERE", withExtension: "html") { NSWorkspace.shared.open(url) } }
+    @objc func guide() { if let url = URL(string: "https://github.com/dawi118/heroes-iii-mac/blob/v1.0.0/docs/INSTALL.md") { NSWorkspace.shared.open(url) } }
     @objc func about() { show("Heroes III for Mac 1.0.0\nPorting Kit launcher · GPL software\n\nUse your own GOG game. Game/runtime payloads are not included. Compatibility and source accompany this app.") }
 }
 

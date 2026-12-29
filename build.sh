@@ -48,7 +48,8 @@ for arch in arm64 x86_64; do
 done
 xcrun lipo -create "$build_dir/HeroesMac-arm64" "$build_dir/HeroesMac-x86_64" -output "$output/Contents/MacOS/HeroesMac"
 for artwork in HeroesArtwork.png WoGArtwork.png; do cp -X "$source_dir/$artwork" "$output/Contents/Resources/$artwork"; done
-for doc in START_HERE.html README.html INSTALL.html MODDING.html TESTING.html ARTWORK.html; do cp -X "$source_dir/$doc" "$output/Contents/Resources/$doc"; done
+cp -X "$source_dir/LICENSE.txt" "$output/Contents/Resources/LICENSE.txt"
+cp -X "$source_dir/docs/ARTWORK.md" "$output/Contents/Resources/ARTWORK.txt"
 cat > "$output/Contents/Info.plist" <<PLIST
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">

@@ -9,7 +9,8 @@ Porting Kit is [free and donation-supported](https://paulthetall.itch.io/porting
 Download **HeroesMac-1.0.0.dmg** from the
 [1.0.0 release's Assets](https://github.com/dawi118/heroes-iii-mac/releases/tag/v1.0.0).
 Open it, drag **Heroes III for Mac.app** onto **Applications**, then eject the
-DMG. Keep the downloaded guides if you want offline help. If you choose the
+DMG. Keep this online guide open while you install; the launcher's
+**Installation** button also opens it. If you choose the
 universal ZIP instead, unzip it and drag its app into Applications. You do not
 need the source ZIP, Terminal, Xcode or a separate Wine installation.
 

@@ -14,24 +14,24 @@ choose **HeroesMac-1.0.0.dmg** under **Assets**. Open it and drag
 **Heroes III for Mac.app** onto **Applications**. The universal ZIP is an
 alternative. You do not need the source-code downloads to play.
 
-1. **Install the base game.** Follow [Install Complete](INSTALL.md#install-complete)
+1. **Install the base game.** Follow [Install Complete](docs/INSTALL.md#install-complete)
    to install Porting Kit and your GOG English Windows offline installer.
    Porting Kit is free and has no 14-day trial.
 2. **Make a working copy.** The guide walks through copying Complete into
    `drive_c/Games/Heroes III Complete`, preserving the original installation.
 3. **Connect this launcher.** Open **Heroes III for Mac**, select **Complete**,
    then **Choose game app…**. Choose the game app **Porting Kit created**.
-4. **Install WoG.** Follow [Add classic WoG](INSTALL.md#add-classic-wog).
+4. **Install WoG.** Follow [Add classic WoG](docs/INSTALL.md#add-classic-wog).
    **Prepare WoG installer…** checks the classic installer and 2006 update.
    Install them into a separate **Heroes III WoG** copy, then select
    **Wake of Gods** in the launcher.
 5. **Play.** Create any missing shortcuts and press **Play** → HD Launcher →
    **Play**. Create the HD executable once as shown in
-   [First launch](INSTALL.md#first-launch). WoG starts with sound enabled,
+   [First launch](docs/INSTALL.md#first-launch). WoG starts with sound enabled,
    original central object dialogs and HD+ off; later preference changes are yours.
 
-**[Full start-to-finish guide](INSTALL.md)** ·
-[Maps, presets and mods](MODDING.md) · [Compatibility](TESTING.md)
+**[Full start-to-finish guide](docs/INSTALL.md)** ·
+[Maps, presets and mods](docs/MODDING.md) · [Compatibility](docs/TESTING.md)
 
 ## Everyday play
 
@@ -42,11 +42,11 @@ copy, and **Maps & Mods** provides imports and backups including saves.
 
 Use **800×600 source size** and **(stretchable) 32-bit GDI** for the classic
 layout, with towns and battles filling the same game area.
-[Display settings](INSTALL.md#display-sound-and-notifications).
+[Display settings](docs/INSTALL.md#display-sound-and-notifications).
 
-The download's **START_HERE.html** is the offline starting point, also available
-through the launcher's **Installation** button. No developer tools are needed.
+The guides live online in **docs/**. The launcher's **Installation** button
+opens the installation guide on GitHub. No developer tools are needed.
 
 Heroes of Might and Magic III, Wake of Gods and their artwork belong to their
 respective rights holders. This is an independent launcher, not an official
-release of either game. [Artwork and rights](ARTWORK.md).
+release of either game. [Artwork and rights](docs/ARTWORK.md).

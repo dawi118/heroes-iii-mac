@@ -76,7 +76,8 @@ It does not qualify untested gameplay features.
 ## Downloaded-package review
 
 The published 1.0.0 download passed archive checksums and a strict app-signature
-check. DMG, ZIP and app-bundled guides matched. The downloaded app passed layout
+check. The initial DMG, ZIP and app-bundled guides matched. The current deployment
+uses online-only Markdown guides and its Installation button opens GitHub. The downloaded app passed layout
 checks with isolated preferences: no remembered installation was used. The
 revised README and installation guide follow a new user from release download
 through the Complete base-game installation and then WoG. A complete fresh Porting Kit/GOG

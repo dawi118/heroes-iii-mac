@@ -11,13 +11,14 @@ HD+ off, with settings backups and later user choices preserved.
 Verification covers both helper architectures, macOS 11 deployment targets,
 strict signatures, native and existing Rosetta self-tests, save-preserving
 imports/backup/restore, shortcut binding, defaults fixtures, archive checksums,
-source allowlists, three-size layouts and offline links. The published download
+source allowlists, three-size layouts and online guide links. The published download
 was reviewed with isolated preferences. A fresh installation on a clean Mac was
 not repeated; precise gameplay and network limits remain in TESTING.md.
 
-Markdown is the editable documentation source. Generated HTML provides offline
-help for the app. User-facing downloads contain the HTML help rather than both
-formats side by side; the complete source remains in the source archive.
+Documentation lives online as Markdown under docs/, with README.md as GitHub's
+landing page. The Installation button opens the matching online guide. No HTML
+help or offline documentation edition is deployed. Downloads contain the app,
+licence and artwork notices; editable source is a separate release asset.
 
 Required software licences and original artwork/third-party rights remain intact.
 No ownership of Heroes III or WoG is asserted by this launcher.
